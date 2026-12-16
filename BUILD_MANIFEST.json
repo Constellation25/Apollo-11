@@ -1,0 +1,11 @@
+{
+  "node": "Apollo-11",
+  "repo": "Constellation25/Apollo-11",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/Apollo-11_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 259,
+  "ts": "2026-12-16T12:58:17Z"
+}
